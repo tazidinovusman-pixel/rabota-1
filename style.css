@@ -1,0 +1,215 @@
+.cimg {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+
+}
+.menu-bar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50px;
+  padding: 15px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+.cart-btn {
+  background-color: #ff1606;   /* оранжевый фон */
+  color: white;                /* белый текст */
+  padding: 10px 20px;          /* внутренние отступы */
+  border-radius: 25px;         /* скруглённые края */
+  text-decoration: none;       /* убрать подчёркивание */
+  font-weight: bold;           /* жирный текст */
+  transition :0.3s; /* плавное наведение */
+  gap: 50px;
+}
+
+.cart-btn:hover {
+  background-color: #e65c00;   /* немного темнее при наведении */
+}
+
+
+.menu-bar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu-bar a:hover {
+  color: #ff6900; /* оранжевый как на Dodo */
+}
+
+.div-1 {
+    width: 150px;
+    height: 200px;
+   
+}
+.div-1 img {
+    width: 50%;
+}
+.div-1 h4 p  {
+    font-size: 28px;
+    
+}
+.div-2{
+    width: 150px;
+    height: 200px;
+    
+}
+.div-2 img {
+    width: 50%;
+}
+.div-2 h4 p {
+    font-size: 28px;
+    text-align: center;
+}
+.div-3{
+    width: 150px;
+    height: 200px;
+    text-align: center;
+}
+.div-3 img {
+    width: 50%;
+}
+.div-3 h4 p {
+    font-size: 28px;
+    text-align: center;
+}
+.less {
+    gap: 30px;
+    margin: 30px;
+    text-align: center;
+}
+.praect {
+    display: flex;
+  gap: 200px;
+  flex-wrap: wrap;
+  border: 1px solid rgb(249, 250, 249);
+}
+.lss{
+    width: 200px;
+    height: 200px;
+    text-align: center;
+}
+.lss img {
+    width: 120%;
+}
+.lss h4 p h3 button {
+    font-size: 28px;
+    text-align: center;
+    
+}
+.lesso {
+    width: 200px;
+    height: 200px;
+}
+.lesso img {
+    width: 120%;
+}
+.lesso h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesson{
+    width: 200px;
+    height: 200px;
+}
+.lesson img {
+    width: 120%;
+}
+.lesson h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lessonn{
+    width: 200px;
+    height: 200px;
+}
+.lessonn img {
+    width: 120%;
+}
+.lessonn h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.leso {
+    width: 200px;
+    height: 200px;
+}
+.leso img {
+    width: 120%;
+}
+.leso h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.leson {
+    width: 200px;
+    height: 200px;
+}
+.leson img {
+    width: 120%;
+}
+.leson h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesn{
+    width: 200px;
+    height: 200px;
+}
+.lesn img {
+    width: 120%;
+}
+.lesn h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesn{
+    width: 200px;
+    height: 200px;
+}
+.lesn img {
+    width: 120%;
+}
+.lesn h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesn{
+    width: 200px;
+    height: 200px;
+}
+.lesn img {
+    width: 120%;
+}
+.lesn h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesnn{
+    width: 200px;
+    height: 200px;
+}
+.lesnn img {
+    width: 100%;
+}
+.lesnn h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+.lesnu {
+    width: 200px;
+    height: 200px;
+}
+.lesnu img {
+    width: 100%;
+}
+.lesnu h4 p  {
+    font-size: 28px;
+    text-align: center;
+}
+
